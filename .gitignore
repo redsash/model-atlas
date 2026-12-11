@@ -1,0 +1,9 @@
+# Personal / machine-local companion docs (never commit)
+LOCAL.md
+**/LOCAL.md
+*.local.md
+**/*.local.md
+local/
+
+# OS / Editor
+.DS_Store
